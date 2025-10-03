@@ -13,7 +13,6 @@ export const stackflowConfig = defineConfig({
       path: url,
       decode: schema.parse,
     },
-    // loader:
   })),
   transitionDuration: stackflowTransitionDuration,
 });

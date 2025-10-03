@@ -7,9 +7,6 @@ type ActivityDescriptionItem = {
   url: string;
 };
 
-/**
- * **추후 코드젠의 용이성을 위해 모든 액티비티의 이름은 snake_case로 작성해요.**
- */
 export const activityDescription = {
   root: {
     schema: z.object({}),

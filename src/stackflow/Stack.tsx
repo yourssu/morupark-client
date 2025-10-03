@@ -16,7 +16,7 @@ export const { Stack } = stackflow({
     }),
     historySyncPlugin({
       config: stackflowConfig,
-      fallbackActivity: () => 'onboarding',
+      fallbackActivity: () => 'root',
     }),
   ],
 });
