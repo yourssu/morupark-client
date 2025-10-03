@@ -1,6 +1,8 @@
 import { ActivityLayout } from '@/components/ActivityLayout';
 import { BaseAppBar } from '@/components/AppBar/BaseAppBar';
 import { Divider } from '@/components/Divider';
+import { HoverTooltip } from '@/components/HoverTooltip';
+import { IcCircleQuestionMark } from '@/components/Icons/IcCircleQuestionMark';
 import { IcClose } from '@/components/Icons/IcClose';
 
 export const WaitlistActivity = () => {
@@ -53,7 +55,18 @@ export const WaitlistActivity = () => {
                   <div className="font-bold">83,136명</div>
                 </div>
                 <div className="flex w-full items-center justify-between text-sm">
-                  <div className="text-neutralSubtle">예매율</div>
+                  <div className="text-neutralSubtle flex items-center gap-0.5">
+                    예매율
+                    <HoverTooltip
+                      content="예매율은 예매 가능한 전체 티켓 중 결제 완료된 비율입니다. 현재 결제 진행 중인 티켓이 있어 실제 선택 가능한 티켓수(잔여석)는 더 적을 수 있습니다."
+                      contentProps={{
+                        side: 'bottom',
+                        className: 'text-neutralSubtle',
+                      }}
+                    >
+                      <IcCircleQuestionMark height={16} width={16} />
+                    </HoverTooltip>
+                  </div>
                   <div className="font-bold">85%</div>
                 </div>
               </div>
