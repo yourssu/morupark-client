@@ -1,6 +1,6 @@
 import type { BaseIconProps } from '@/components/Icons/type';
 
-export const IcCircleQuestionMark = ({ width = 16, height = 16, ...props }: BaseIconProps) => {
+export const IcQuestionMarkCircle = ({ width = 16, height = 16, ...props }: BaseIconProps) => {
   return (
     <svg
       fill="none"

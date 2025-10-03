@@ -2,16 +2,41 @@ import { ActivityLayout } from '@/components/ActivityLayout';
 import { BaseAppBar } from '@/components/AppBar/BaseAppBar';
 import { Divider } from '@/components/Divider';
 import { HoverTooltip } from '@/components/HoverTooltip';
-import { IcCircleQuestionMark } from '@/components/Icons/IcCircleQuestionMark';
+import { IcAlertTriangle } from '@/components/Icons/IcAlertTriangle';
 import { IcClose } from '@/components/Icons/IcClose';
+import { IcQuestionMarkCircle } from '@/components/Icons/IcQuestionMarkCircle';
+import { useAlertDialog } from '@/hooks/useAlertDialog';
 
 export const WaitlistActivity = () => {
+  const open = useAlertDialog();
+
+  const onAlertButtonClick = async () => {
+    open({
+      content: {
+        title: '대기열 참여 실패',
+        description: (
+          <div className="leading-[24px]">
+            현재 접속자가 많아 대기열 참여가 불가능합니다.
+            <br />
+            잠시 후 다시 시도해 주세요.
+          </div>
+        ),
+        icon: (
+          <div className="text-[#ffc107]">
+            <IcAlertTriangle height={100} width={100} />
+          </div>
+        ),
+      },
+      primaryButtonText: '확인',
+    });
+  };
+
   return (
     <ActivityLayout>
       <ActivityLayout.ScrollArea>
         <ActivityLayout.Header>
           <BaseAppBar>
-            <button>⚠️</button>
+            <button onClick={onAlertButtonClick}>⚠️</button>
             <BaseAppBar.Title />
             <BaseAppBar.CloseButton>
               <IcClose height={28} width={28} />
@@ -64,7 +89,7 @@ export const WaitlistActivity = () => {
                         className: 'text-neutralSubtle',
                       }}
                     >
-                      <IcCircleQuestionMark height={16} width={16} />
+                      <IcQuestionMarkCircle height={16} width={16} />
                     </HoverTooltip>
                   </div>
                   <div className="font-bold">85%</div>
