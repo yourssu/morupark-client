@@ -3,6 +3,7 @@
 
 @layer base {
   * {
+    font-family: 'Pretendard Variable', sans-serif;
     box-sizing: border-box;
 
     scrollbar-width: thin;
