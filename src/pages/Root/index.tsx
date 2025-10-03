@@ -1,3 +1,5 @@
+import { useFlow } from '@stackflow/react/future';
+
 import { ActivityLayout } from '@/components/ActivityLayout';
 import { BaseAppBar } from '@/components/AppBar/BaseAppBar';
 import { Button } from '@/components/Button';
@@ -9,6 +11,8 @@ import { ProductInfo } from '@/pages/Root/components/ProductInfo';
 import { ProductThumbnail } from '@/pages/Root/components/ProductThumbnail';
 
 export const RootActivity = () => {
+  const { push } = useFlow();
+
   return (
     <ActivityLayout>
       <ActivityLayout.ScrollArea>
@@ -24,7 +28,7 @@ export const RootActivity = () => {
           </BaseAppBar>
         </ActivityLayout.Header>
 
-        <ActivityLayout.Body className="py-0">
+        <ActivityLayout.Body>
           <ProductThumbnail />
           <ProductInfo />
           <Divider />
@@ -32,7 +36,7 @@ export const RootActivity = () => {
         </ActivityLayout.Body>
 
         <ActivityLayout.Footer>
-          <Button>예매하기</Button>
+          <Button onClick={() => push('waitlist', {})}>예매하기</Button>
         </ActivityLayout.Footer>
       </ActivityLayout.ScrollArea>
     </ActivityLayout>

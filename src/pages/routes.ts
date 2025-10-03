@@ -9,4 +9,9 @@ export const routes: Record<ActivityName, ActivityComponentType<any>> = {
       default: module.RootActivity,
     })),
   ),
+  waitlist: lazy(() =>
+    import('@/pages/Waitlist').then((module) => ({
+      default: module.WaitlistActivity,
+    })),
+  ),
 };

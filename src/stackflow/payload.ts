@@ -5,4 +5,5 @@ type noopPayload = never;
 // Todo: type driven from ActivityName?
 export type ActivityNameWithPayload = {
   root: noopPayload;
+  waitlist: noopPayload;
 };

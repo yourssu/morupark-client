@@ -12,6 +12,10 @@ export const activityDescription = {
     schema: z.object({}),
     url: '/',
   },
+  waitlist: {
+    schema: z.object({}),
+    url: '/waitlist',
+  },
 } as const satisfies Record<string, ActivityDescriptionItem>;
 
 export type ActivityName = keyof typeof activityDescription;
