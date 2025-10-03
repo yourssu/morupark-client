@@ -1,0 +1,33 @@
+@import 'tailwindcss';
+@import './vars.css';
+
+@layer base {
+  * {
+    box-sizing: border-box;
+
+    scrollbar-width: thin;
+    scrollbar-color: var(--scrollbarThumb) transparent;
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+  }
+
+  html,
+  body {
+    position: fixed;
+    overflow: hidden;
+  }
+
+  #root,
+  [data-stackflow-activity-id],
+  [data-part='paper'],
+  [data-part='paper'] > div:not([data-activity-scroll-area]) {
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior: none;
+    overflow-y: hidden !important;
+  }
+}

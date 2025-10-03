@@ -1,0 +1,15 @@
+@import 'tailwindcss';
+
+@theme inline {
+  --color-neutral: #111111;
+  --color-neutralMuted: #515862;
+  --color-neutralSubtle: #7d7d7d;
+
+  --color-bluePrimary: #4154ff;
+  --color-redPrimary: #ff0000;
+
+  --color-text-chipActive: var(--color-bluePrimary);
+  --color-text-chipDefault: var(--color-neutralMuted);
+  --color-bg-chipActive: #f1f1fb;
+  --color-bg-chipDefault: #f3f3f5;
+}
