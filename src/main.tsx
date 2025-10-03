@@ -1,7 +1,6 @@
-import '@stackflow/plugin-basic-ui/index.css';
-
 import './styles/index.css';
 
+import '@stackflow/plugin-basic-ui/index.css';
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 

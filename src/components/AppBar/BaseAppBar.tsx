@@ -40,7 +40,7 @@ const CloseButton = ({
 };
 
 const Title = ({ children, className }: React.PropsWithChildren<{ className?: string }>) => {
-  return <div className={cn('text-lg font-semibold', className)}>{children}</div>;
+  return <div className={cn('text-center text-lg font-semibold', className)}>{children}</div>;
 };
 
 export const BaseAppBar = ({
@@ -48,12 +48,10 @@ export const BaseAppBar = ({
   className,
 }: React.PropsWithChildren<{ className?: string }>) => {
   return (
-    <div className="w-full px-2.5 py-3">
-      <div
-        className={cn('grid w-full grid-cols-[28px_1fr_28px] items-center gap-4 px-2.5', className)}
-      >
-        {children}
-      </div>
+    <div
+      className={cn('grid w-full grid-cols-[28px_1fr_28px] items-center gap-4 px-2.5', className)}
+    >
+      {children}
     </div>
   );
 };

@@ -1,6 +1,6 @@
 import type { BaseIconProps } from '@/components/Icons/type';
 
-export const IcArrowsChevronLeft = ({ width = 16, height = 16, ...props }: BaseIconProps) => {
+export const IcSearch = ({ width = 16, height = 16, ...props }: BaseIconProps) => {
   return (
     <svg
       fill="none"

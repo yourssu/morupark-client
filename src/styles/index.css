@@ -7,7 +7,7 @@
     box-sizing: border-box;
 
     scrollbar-width: thin;
-    scrollbar-color: #4d4d59 transparent;
+    scrollbar-color: rgba(0, 29, 58, 0.18) transparent;
   }
 
   html,

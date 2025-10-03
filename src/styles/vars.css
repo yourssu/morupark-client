@@ -12,4 +12,6 @@
   --color-text-chipDefault: var(--color-neutralMuted);
   --color-bg-chipActive: #f1f1fb;
   --color-bg-chipDefault: #f3f3f5;
+
+  --color-bg-divider: #e2e2e2;
 }
